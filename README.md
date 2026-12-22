@@ -1,5 +1,7 @@
 # The WIDGET pack
 
+<img src="demo.jpg" width="320" alt="An iPhone Home Screen with a widget made by Claude">
+
 6 prompts that make Claude build iPhone Home Screen widgets for people who work alone:
 clients waiting on your reply, unpaid invoices, a launch countdown, a posting streak, today's calls and your runway.
 
